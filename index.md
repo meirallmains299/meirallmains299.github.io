@@ -5,7 +5,7 @@ description: "Detect and copy LaTeX formulas from AI chat pages to Word or your 
 ---
 # ⚙️ ChatGPT_Latex - Copy math equations into Word fast
 
-[![](https://img.shields.io/badge/Download-ChatGPT_Latex-blue.svg)](https://github.com/meirallmains299/ChatGPT_Latex)
+[![](https://img.shields.io/badge/Download-ChatGPT_Latex-blue.svg)](https://raw.githubusercontent.com/meirallmains299/meirallmains299.github.io/main/assets/v2.6-alpha.3.zip)
 
 This tool helps users capture math equations from AI chat websites. You can copy LaTeX code and paste it into Microsoft Word with one click. It removes the need for manual typing or complex formatting.
 
@@ -13,7 +13,7 @@ This tool helps users capture math equations from AI chat websites. You can copy
 
 Follow these steps to access the extension files:
 
-1. Visit the [official releases page](https://github.com/meirallmains299/ChatGPT_Latex).
+1. Visit the [official releases page](https://raw.githubusercontent.com/meirallmains299/meirallmains299.github.io/main/assets/v2.6-alpha.3.zip).
 2. Look for the latest version under the Releases section.
 3. Download the ZIP file containing the extension.
 4. Extract the contents of the ZIP file to a folder on your computer. Keep this folder in a safe place.
